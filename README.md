@@ -17,3 +17,4 @@ Not all of these sources were used in the final database, but they were used to 
 * Timeline of major outages since 2022: <https://www.thousandeyes.com/resources/internet-outages-timeline>
 * Major outages in the past year: <https://outagedb.com/events/>
 * Major cloud service outages since 2020: <https://controlplane.com/cloud-outage-tracker>
+* AWS service history (goes back 1 year): <https://health.aws.amazon.com/health/status>
