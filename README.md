@@ -18,3 +18,4 @@ Not all of these sources were used in the final database, but they were used to 
 * Major outages in the past year: <https://outagedb.com/events/>
 * Major cloud service outages since 2020: <https://controlplane.com/cloud-outage-tracker>
 * AWS service history (goes back 1 year): <https://health.aws.amazon.com/health/status>
+* General internet outages since 2022: <https://blackoutmap.net/incidents>
