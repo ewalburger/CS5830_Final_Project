@@ -25,3 +25,11 @@ Not all of these sources were used in the final database, but they were used to 
 Emberly will make a dataset out of this data for general internet outages and where they are:
 
 * General internet outages since 2022: <https://blackoutmap.net/incidents>
+
+## Creating the Internet Outage Scraper Dataset
+
+Run the internet_outage_scraper.ipynb to create the dataset.
+The dataset that was created using the scraper can be found in the data folder which will be pushed to github.
+It's called internet_outages.csv.
+This dataset was created using all the data from January 2022 - November 2026 on this website: 
+<https://blackoutmap.net/incidents?m=2026-11>.
