@@ -1,0 +1,70 @@
+date,services,company,geo_impact,duration_hours,notes
+20261112,"Microsoft 365,Outlook",Microsoft,Global,20,
+20261020,Google Cloud,Google,United Kingdom,5,
+20260916,Salesforce,Salesforce,Global,4.5,
+20260623,Claude API,Anthropic,Global,1,
+20260612,"Facebook,Messenger,WhatsApp,Instagram",Meta,Global,2,
+20260610,Gemini,Google,Global,7,
+20260220,Cloudflare,Cloudflare,Global,1.5,
+20251219,"YouTube,YouTube Music,google.com",Google,Global,1.5,
+20251205,"Cloudflare,Zoom,Canva,LinkedIn,Coinbase",Cloudflare,Global,0.5,
+20251118,Cloudflare,Cloudflare,Global,5.5,
+20251029,"Azure,Microsoft 365",Microsoft,Global,8,Website was unclear. Had to find the time myself
+20251020,AWS,Amazon,Global,15,
+20251009,"Microsoft 365,Microsoft Teams,AT&T",Microsoft,United States,1,
+20251009,"Microsoft 365,Azure",Microsoft,"Middle East,Africa,Europe,United Kingdom",3,
+20250724,Starlink,Starlink,Global,2.5,
+20250714,"Cloudflare,Cloudflare DNS",Cloudflare,Global,1,
+20250612,Google Cloud,Google,Global,2.5,
+20250416,Spotify,Spotify,Global,3,
+20250416,Zoom,Zoom,Global,2,
+20250317,Workday,Workday,Global,1,
+20250310,Twitter (X),X,Global,8.5,
+20250226,Slack,Slack,Global,9,
+20250123,ChatGPT,OpenAI,Global,3,
+20241211,"Facebook,Instagram",Meta,Global,1,
+20241211,"ChatGPT,Sora",OpenAI,Global,4.5,Had to look this one up too
+20241125,Outlook,Microsoft,Global,33,"Website implies this lasted just over 10 hours, but that's just how long it took for Microsoft to send its first update"
+20241001,Workday,Workday,Global,4,Had to look this one up too
+20241001,Salesforce,Salesforce,Global,2,
+20240916,"Cloudflare,Zoom,HubSpot",Cloudflare,Global,2,
+20240912,Microsoft 365,Microsoft,Global,1.5,
+20240812,"GMail,Google Meet",Google,"United Kingdom,Global",0.5,"""United Kingdom/Multi-Region"""
+20240805,LinkedIn,Microsoft,Global,1,
+20240730,Azure,Microsoft,Global,2,
+20240719,Windows,CrowdStrike,Global,5,The infamous incident. Brought down the world. 5 hours was about how long it took to deploy the fix; users had to roll out their own fixes afterward
+20240529,Starlink,Starlink,Global,0.75,
+20240516,Salesforce,Salesforce,Global,4,
+20240514,"Facebook,Instagram",Meta,Global,3.5,
+20240501,google.com,Google,Global,1,
+20240429,Twitter (X),X,Global,1,
+20240405,Azure,Microsoft,"Middle East,Africa,Europe,United Kingdom",,"This seems to be a 4-hour intermittent degraded status, not a full-on outage. No other sites reported this outage"
+20240403,WhatsApp,Meta,Global,1,
+20240326,Confluence,Atlassian,Global,1,
+20240306,LinkedIn,Microsoft,Global,2,
+20240305,"Comcast,AWS,Salesforce,Webex",Comcast,Global,2,
+20240305,"Facebook,Instagram",Meta,Global,2,
+20240126,Microsoft Teams,Microsoft,Global,7.5,"One major outage at 15:00, then out from 16:00 to 23:00. I split the difference and went with 7.5 hours"
+20231108,Optus,Optus,Australia,10,
+20231026,OneLogin,OneLogin,"North America,United States,Canada",2,
+20230908,Square,Square,Global,18.5,
+20230802,Slack,Slack,Global,2,
+20230613,AWS,Amazon,Global,2,
+20230405,Concur,Concur,Global,3,
+20230404,Virgin Media UK,Virgin Media,United Kingdom,18,"This is actually two outages back-to-back, so 18 hours may be slightly unfair"
+20230314,Reddit,Reddit,Global,5,
+20230307,"Salesforce,Azure,LastPass,Concur",Akamai,Global,1.5,
+20230306,Twitter (X),X,Global,1,"It was actually called Twitter at this point, but it's easier to keep it with the other ""X"" entries. Elon had already bought Twitter a few months prior, but the ""X"" rebrand wouldn't happen until July"
+20230207,Outlook,Microsoft,Global,1.5,
+20230203,Okta,Okta,Global,0.5,
+20230125,"Azure,Microsoft Teams,Outlook,Sharepoint",Microsoft,Global,1.5,
+20221205,AWS,Amazon,Global,1,
+20221025,WhatsApp,Meta,Global,2,
+20221025,"Zscaler Internet Access,Microsoft 365,ServiceNow,Salesforce",Zscaler,Global,3.5,
+20220915,Zoom,Zoom,Global,1,
+20220809,"google.com,Google Maps,Google Search",Google,Global,1,
+20220728,"AWS,Cisco,Webex,Okta,Splunk",Amazon,Global,3,
+20220708,Rogers Communications,Rogers,Canada,24,
+20220405,"Confluence,Jira,Opsgenie",Atlassian,Global,336,Lasted 14 days. Repairs weren't started until 20220408
+20220328,Twitter (X),X,Global,0.75,"This was before Elon bought Twitter, but it's still easier to link them together"
+20220225,British Airways,British Airways,"United Kingdom,Global",15,
