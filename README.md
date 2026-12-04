@@ -33,3 +33,15 @@ The dataset that was created using the scraper can be found in the data folder w
 It's called internet_outages.csv.
 This dataset was created using all the data from January 2022 - November 2026 on this website: 
 <https://blackoutmap.net/incidents?m=2026-11>.
+
+## Things to look at in analysis:
+
+* what countries have the most outages?
+* frequency of severity level of outages?
+* scatterplot of outages over time
+* linear regression to see how frequency of outages has changed over time and what factors influence that
+* severity vs length of outages and see if there's any correlation (blend datasets for that)
+* mostly just focus on descriptive statistics rather than modeling to look at interesting things that we notice with outages
+
+* combine two into dataframe
+* focus on visualization
