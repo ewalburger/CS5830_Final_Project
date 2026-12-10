@@ -25,7 +25,7 @@ start_date,company,region,std_region,country,duration_sec,cause,description,t1_f
 20251029,Azure,Global,global,Global,30240,Configuration,"Freakazoid, I guess (a specific sequence of various customer config changes' metadata brought down the system)",TRUE
 20251028,AWS,us-east-1,us_east,United States,49380,,,FALSE
 20251019,AWS,us-east-1,us_east,United States,52320,DNS,Race condition in automated DNS that could not be repaired automatically,FALSE
-20251009,Azure,"Africa, Europe, APAC, Middle East",global,Global,29400,Configuration,A specific sequence of various metadata was about to bring down the system in one region. The genius engineers bypassed safety checks to roll out a fix that ended up allowing the issue to spread,TRUE
+20251009,Azure,"Africa, Europe, APAC, Middle East",global,Global,29400,Configuration,A specific sequence of various metadata was about to bring down the system in one region. Engineers bypassed safety checks to roll out a fix that ended up allowing the issue to spread,TRUE
 20250926,Azure,Switzerland North,eu_west,Switzerland,79500,Configuration,Malformed certificate was pushed to all AZs at once,FALSE
 20250912,Cloudflare,Global,global,Global,4500,Software Bug,Dashboard bug that repeatedly made unnecessary calls to Tenant Service API,FALSE
 20250821,Cloudflare,Links to AWS us-east-1,us_east,United States,13860,Capacity Overload,One customer sent a bunch of requests from AWS region; AWS started rerouting them all through a specific Cloudflare edge,FALSE
